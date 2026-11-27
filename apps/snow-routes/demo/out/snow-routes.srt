@@ -1,0 +1,87 @@
+1
+00:00:03,203 --> 00:00:06,160
+At five in the morning after a snowfall, rural
+
+2
+00:00:06,160 --> 00:00:09,823
+districts decide whether school buses can hold the hills.
+
+3
+00:00:10,757 --> 00:00:14,579
+Snow Routes interpolates every stop’s elevation into a
+
+4
+00:00:14,579 --> 00:00:17,977
+printed survey contour map with a snowline tint.
+
+5
+00:00:18,785 --> 00:00:22,219
+Each bus route is stitched across the contours: solid
+
+6
+00:00:22,219 --> 00:00:26,625
+where serviceable, dashed ice-blue where the grade exceeds traction.
+
+7
+00:00:27,425 --> 00:00:29,825
+Turn the surface dial from Packed to Ice
+
+8
+00:00:29,825 --> 00:00:32,465
+and watch every steep hill turn dashed live.
+
+9
+00:00:33,270 --> 00:00:35,708
+Switch back to Packed snow to see the
+
+10
+00:00:35,708 --> 00:00:39,200
+snow-route bypass threads and grey skipped-stop pins.
+
+11
+00:00:40,003 --> 00:00:44,043
+Switch to the Riders lens to highlight routes with stranded students.
+
+12
+00:00:44,843 --> 00:00:47,567
+Click a route in the Today panel to focus its
+
+13
+00:00:47,567 --> 00:00:50,593
+contour thread and see skipped stops and run time.
+
+14
+00:00:51,394 --> 00:00:53,462
+Toggle to the List view to verify the
+
+15
+00:00:53,462 --> 00:00:56,034
+same skipped-stop and delay counts in a table.
+
+16
+00:00:56,839 --> 00:01:02,419
+Open the Chalk board where the superintendent records the official run-mode call.
+
+17
+00:01:03,225 --> 00:01:07,465
+Calling Normal on a snow-route without a forty-character reason is refused.
+
+18
+00:01:08,270 --> 00:01:11,879
+With a full forty-character justification, the superintendent’s
+
+19
+00:01:11,879 --> 00:01:14,170
+call is recorded for the morning notice.
+
+20
+00:01:14,974 --> 00:01:18,667
+Open Parent notice for the printable 05:30 bulletin
+
+21
+00:01:18,667 --> 00:01:21,999
+listing every affected route and skipped stop.
+
+22
+00:01:22,800 --> 00:01:29,920
+Snow Routes turns a 05:00 guesswork phone call into repeatable, documented hill arithmetic.
